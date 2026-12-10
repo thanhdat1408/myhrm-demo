@@ -1,0 +1,1 @@
+import{a as e,h as t,u as n}from"./chunk-OB3PAWPO-BbFMwWPX.js";var r=t();function i(){let t=new URLSearchParams(n().search),i=t.get(`ma`)??t.get(`prj_id`);return(0,r.jsx)(e,{to:i?`/ngan-sach-du-an/${encodeURIComponent(i)}`:`/ngan-sach-du-an`,replace:!0})}export{i as BudgetReportPage};

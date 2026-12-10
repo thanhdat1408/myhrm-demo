@@ -1,0 +1,31 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "HRM Demo",
+  "version": "1.0.0",
+  "identifier": "vn.nshc.hrmdemo",
+  "build": {
+    "frontendDist": "../../../../web/dist-demo-static"
+  },
+  "app": {
+    "windows": [],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "msi"
+    ],
+    "publisher": "Phong Nhan su Hanh chinh",
+    "copyright": "(c) Pham Thanh Dat",
+    "icon": [
+      "icons/icon.ico",
+      "icons/icon.png"
+    ],
+    "windows": {
+      "digestAlgorithm": "sha256"
+    },
+    "licenseFile": "license.rtf"
+  }
+}

@@ -1,0 +1,930 @@
+{
+ "generatedAt": "2026-12-10T09:38:12.699Z",
+ "current": "06.02",
+ "versions": [
+  {
+   "v": "05.34",
+   "title": "Thùng rác chung, Rà soát, đồng bộ, thiết kế gọn, Thiết kế phiếu nhập liệu",
+   "date": "2026-11-13",
+   "last": "2026-11-13",
+   "status": "",
+   "lead": "Một màn Thùng rác cho mọi loại dữ liệu đã xoá",
+   "points": [
+    "Khôi phục hoặc xoá hẳn",
+    "Tự chuyển vào Lưu trữ sau 30 ngày",
+    "Chọn nhiều dòng bằng Shift",
+    "Bỏ các thùng rác rời rạc"
+   ]
+  },
+  {
+   "v": "05.31",
+   "title": "Bản trình diễn và dọn dữ liệu, Báo cáo dự án",
+   "date": "2026-11-07",
+   "last": "2026-11-12",
+   "status": "",
+   "lead": "Bản trình diễn dùng dữ liệu riêng, dọn dữ liệu tạm",
+   "points": [
+    "Bản trình diễn tách khỏi dữ liệu thật",
+    "Dọn file tạm, file nháp",
+    "Công bố bản quyền",
+    "Cập nhật tài liệu hướng dẫn"
+   ]
+  },
+  {
+   "v": "05.29",
+   "title": "Khởi động phần mềm, Nâng cấp giao diện",
+   "date": "2026-11-05",
+   "last": "2026-11-05",
+   "status": "Chờ xem",
+   "lead": "Mở và đóng phần mềm ổn định hơn",
+   "points": [
+    "Báo rõ khi chưa kết nối dữ liệu",
+    "Thanh tiến trình khi nạp lần đầu",
+    "Chỉ mở một cửa sổ, đóng hẳn khi đăng xuất",
+    "Thanh công cụ, thanh thời gian và nút ẩn dữ liệu nhạy cảm"
+   ]
+  },
+  {
+   "v": "05.27",
+   "title": "Rà soát trải nghiệm, Lịch, Định biên gộp, Ngân sách Mẫu 3",
+   "date": "2026-11-03",
+   "last": "2026-11-03",
+   "status": "",
+   "lead": "Kế hoạch rà soát trải nghiệm trước khi đóng gói",
+   "points": [
+    "An toàn dữ liệu",
+    "Một con số một nghĩa trên mọi màn",
+    "Bớt nhiễu giao diện",
+    "Mở hướng dẫn đúng màn đang xem"
+   ]
+  },
+  {
+   "v": "05.24",
+   "title": "Nhật ký, máy truy cập, Báo cáo tình trạng nhân lực",
+   "date": "2026-10-31",
+   "last": "2026-11-03",
+   "status": "Chờ xem",
+   "lead": "Gọn nhật ký thao tác và quản lý máy truy cập",
+   "points": [
+    "Gộp thao tác lặp, thêm cột Số lần",
+    "Phân loại và tô màu dòng",
+    "Gom máy theo thiết bị, duyệt / chặn cả nhóm",
+    "Hiện trạng theo cấp và bộ môn"
+   ]
+  },
+  {
+   "v": "05.22",
+   "title": "Thực chi ngân sách, danh mục, Tài liệu hướng dẫn",
+   "date": "2026-10-31",
+   "last": "2026-10-31",
+   "status": "",
+   "lead": "Theo dõi thực chi so với ngân sách và màn Danh mục",
+   "points": [
+    "So sánh thực chi, thực chi theo tháng",
+    "Cảnh báo khi gần chạm hoặc vượt ngân sách",
+    "Báo cáo thực hiện ngân sách lương",
+    "Danh mục dùng chung trong Quản trị"
+   ]
+  },
+  {
+   "v": "05.20",
+   "title": "Đồng bộ bản điện thoại, Quản lý trực tiếp dùng chung",
+   "date": "2026-10-30",
+   "last": "2026-10-31",
+   "status": "Chờ xem",
+   "lead": "Cập nhật tính năng mới lên bản điện thoại",
+   "points": [
+    "Đăng nhập theo tài khoản, dữ liệu theo quyền",
+    "Menu gom nhóm, trang nhóm dạng thẻ",
+    "Bảng lương 3P, Chính sách, Quyền lợi theo chức danh",
+    "Dùng chung ở phiếu định biên, hồ sơ, sơ đồ"
+   ]
+  },
+  {
+   "v": "05.18",
+   "title": "Giao diện chung, tìm kiếm, Chính sách và định mức, Bảng lương 3P",
+   "date": "2026-10-29",
+   "last": "2026-10-30",
+   "status": "Chờ duyệt",
+   "lead": "Phím tắt, tìm nhanh và quy hoạch menu",
+   "points": [
+    "Trang tổng hợp, Hướng dẫn, Tìm nhanh",
+    "Chỉnh độ rộng cột ở mọi bảng",
+    "Menu 3 tầng: tab cha, tab con, tab cháu",
+    "Rà soát bảng dùng chung"
+   ]
+  },
+  {
+   "v": "05.15",
+   "title": "Thang lương, ngân sách lương, Phiếu KPI",
+   "date": "2026-10-28",
+   "last": "2026-10-28",
+   "status": "",
+   "lead": "Thang lương 3 mảng và thống kê ngân sách lương dự án",
+   "points": [
+    "Công tắc Tách / Gộp bậc",
+    "Ban hành thang lương",
+    "Định biên gộp, ngân sách Mẫu 3",
+    "Compa-ratio theo cấp bậc"
+   ]
+  },
+  {
+   "v": "05.13",
+   "title": "Rà soát đồng bộ giao diện, Quản trị viên và phân quyền",
+   "date": "2026-10-28",
+   "last": "2026-10-28",
+   "status": "",
+   "lead": "Rà soát giao diện máy tính và điện thoại",
+   "points": [
+    "Thời gian mở màn giảm khoảng một nửa",
+    "Dùng được trên màn hình điện thoại",
+    "Biểu đồ theo chuẩn chung",
+    "Quyền theo menu: Hiện, Xem, Sửa, Xoá, Xuất"
+   ]
+  },
+  {
+   "v": "05.11",
+   "title": "Việc cần làm và thông báo, Rà soát và tối ưu",
+   "date": "2026-10-27",
+   "last": "2026-10-27",
+   "status": "",
+   "lead": "Màn Việc cần làm và chuông thông báo",
+   "points": [
+    "Lọc phiếu theo người duyệt",
+    "Nghỉ phép, công tác, thử việc sắp kết thúc",
+    "18 khung chia 2 màn",
+    "Mở màn nhanh hơn"
+   ]
+  },
+  {
+   "v": "05.09",
+   "title": "Khảo sát hệ thống nguồn, Dữ liệu tài chính, Nguồn tiềm năng",
+   "date": "2026-10-27",
+   "last": "2026-10-30",
+   "status": "",
+   "lead": "Khảo sát cấu trúc dữ liệu nhân sự và kế toán của hệ thống nguồn",
+   "points": [
+    "Bảng nhân sự và bảng kế toán cần dùng",
+    "Cách tính lương của hệ thống nguồn",
+    "Ý tưởng cài nhẹ, mở nhanh cho máy con",
+    "Ghép người giữa hai nguồn"
+   ]
+  },
+  {
+   "v": "05.06",
+   "title": "Menu Hệ thống, Dữ liệu hồ sơ nhân viên",
+   "date": "2026-10-26",
+   "last": "2026-10-27",
+   "status": "",
+   "lead": "Sắp xếp lại menu Hệ thống",
+   "points": [
+    "Sao lưu: mã chất lượng dữ liệu đọc được, bố cục 2 cột",
+    "Đổi passcode trong Cài đặt",
+    "Thư mục dữ liệu chuyển sang Tải lên",
+    "Người thân, quan hệ, bước tuyển dụng"
+   ]
+  },
+  {
+   "v": "05.04",
+   "title": "Rà soát dung lượng, Bảo mật và đóng gói",
+   "date": "2026-10-24",
+   "last": "2026-10-24",
+   "status": "",
+   "lead": "Đo và dọn dung lượng toàn dự án",
+   "points": [
+    "Dọn file tạm và bản trùng",
+    "Tối ưu bản điện thoại",
+    "Giảm dung lượng bản sao lưu đám mây",
+    "Mật khẩu cho file đồng bộ và file nén lưu trữ"
+   ]
+  },
+  {
+   "v": "05.02",
+   "title": "Nghiên cứu cải tiến nhân sự, Sơ đồ kiến trúc hệ thống",
+   "date": "2026-10-26",
+   "last": "2026-10-26",
+   "status": "",
+   "lead": "Bài nghiên cứu cải tiến quản trị nhân sự",
+   "points": [
+    "Phân tích vấn đề và nguyên nhân gốc",
+    "Đề xuất giải pháp và lộ trình",
+    "Bảng, lưu đồ, ma trận ưu tiên",
+    "Chức năng, luồng dữ liệu, kiến trúc"
+   ]
+  },
+  {
+   "v": "06.02",
+   "title": "Ngân sách vận hành",
+   "date": null,
+   "last": null,
+   "status": "",
+   "lead": "",
+   "points": []
+  },
+  {
+   "v": "06.01",
+   "title": "Bộ chính sách",
+   "date": "2026-11-14",
+   "last": "2026-12-09",
+   "status": "Chờ xem",
+   "lead": "Bộ văn bản chính sách, quy định nhân sự",
+   "points": [
+    "21 văn bản chia 8 nhóm",
+    "Bảng chính sách và định mức có công thức",
+    "Lưu bản nháp và xuất Word từ phần mềm"
+   ]
+  },
+  {
+   "v": "04.24",
+   "title": "Lập phiếu kỳ dự án",
+   "date": "2026-10-25",
+   "last": "2026-10-25",
+   "status": "",
+   "lead": "Cải tiến lập phiếu định biên và ngân sách theo kỳ dự án",
+   "points": [
+    "Danh sách phiếu mở nhanh",
+    "Chọn tháng bắt đầu, kết thúc dự án",
+    "Thẻ Biến số giãn hết chiều ngang",
+    "Địa điểm và khoảng cách dự án"
+   ]
+  },
+  {
+   "v": "04.23",
+   "title": "Rà soát giao diện, logic",
+   "date": "2026-10-25",
+   "last": "2026-10-25",
+   "status": "",
+   "lead": "Rà soát toàn bộ màn hình và logic dữ liệu",
+   "points": [
+    "Sửa lỗi giao diện ở chế độ sáng và tối",
+    "Sửa lỗi logic dữ liệu",
+    "Xử lý mã nhân viên trùng, lớp sửa tay"
+   ]
+  },
+  {
+   "v": "04.22",
+   "title": "Xuất PDF hồ sơ",
+   "date": "2026-10-25",
+   "last": "2026-10-25",
+   "status": "",
+   "lead": "Làm lại bản PDF hồ sơ nhân viên và ứng viên",
+   "points": [
+    "3 bản: Rút gọn, Đầy đủ, Đầy đủ kèm lộ trình",
+    "Quá trình công tác dạng dòng thời gian",
+    "Bổ sung bằng cấp, chứng chỉ, lương thưởng cũ"
+   ]
+  },
+  {
+   "v": "04.21",
+   "title": "Sửa hồ sơ nhân viên",
+   "date": "2026-10-25",
+   "last": "2026-10-25",
+   "status": "",
+   "lead": "Hoàn thiện hồ sơ nhân viên áp dụng cho mọi người",
+   "points": [
+    "Đơn vị khi tái tuyển dụng",
+    "Tab Cơ bản, Lương, Lộ trình, Tuyển dụng",
+    "Sơ đồ quan hệ trong hồ sơ"
+   ]
+  },
+  {
+   "v": "04.20",
+   "title": "Tiêu chuẩn và từ điển năng lực",
+   "date": "2026-10-25",
+   "last": "2026-10-25",
+   "status": "Kế hoạch",
+   "lead": "Kế hoạch lập lại tiêu chuẩn và từ điển năng lực",
+   "points": [
+    "Thang 5 cấp độ có số đo",
+    "Nhóm năng lực chung, quản lý, chuyên môn",
+    "Ma trận áp dụng theo vị trí"
+   ]
+  },
+  {
+   "v": "04.19",
+   "title": "Viết mô tả công việc mới",
+   "date": "2026-10-24",
+   "last": "2026-10-25",
+   "status": "Chờ duyệt",
+   "lead": "Soạn mô tả công việc mới dạng phiếu có phiên bản",
+   "points": [
+    "Thông tin chung và sơ đồ quản lý",
+    "Nhiệm vụ có trọng số và tiêu chuẩn hoàn thành",
+    "Tiêu chuẩn năng lực và KPI chính",
+    "Xuất A4 dọc theo mẫu biểu"
+   ]
+  },
+  {
+   "v": "04.18",
+   "title": "Menu Quy trình",
+   "date": "2026-10-24",
+   "last": "2026-10-24",
+   "status": "Kế hoạch",
+   "lead": "Kế hoạch menu Quy trình theo vòng đời nhân sự",
+   "points": [
+    "Sơ đồ tổng từ lúc vào đến lúc nghỉ",
+    "Lưu đồ từng quy trình",
+    "Mô tả và biểu mẫu đính kèm"
+   ]
+  },
+  {
+   "v": "04.17",
+   "title": "Bộ quy trình nhân sự",
+   "date": "2026-10-24",
+   "last": "2026-10-24",
+   "status": "Chờ góp ý",
+   "lead": "Soạn lại bộ văn bản chính sách, quy trình nhân sự",
+   "points": [
+    "Lọc tài liệu hiện có",
+    "Khung chung theo mẫu mới",
+    "Chính sách, vòng đời nhân viên, nội quy, biểu mẫu"
+   ]
+  },
+  {
+   "v": "04.16",
+   "title": "Lộ trình nghề nghiệp",
+   "date": "2026-10-24",
+   "last": "2026-11-09",
+   "status": "Kế hoạch",
+   "lead": "Lộ trình nghề nghiệp theo nhóm, cấp bậc và bậc lương",
+   "points": [
+    "Tiêu chuẩn từng bậc",
+    "Lộ trình từng nhân viên và mức sẵn sàng",
+    "Lộ trình khung lương",
+    "Luồng duyệt nhiều cấp"
+   ]
+  },
+  {
+   "v": "04.15",
+   "title": "Tham vấn quản trị nhân sự",
+   "date": "2026-10-24",
+   "last": "2026-10-24",
+   "status": "",
+   "lead": "Đề xuất cải tiến theo góc nhìn quản trị nhân sự",
+   "points": [
+    "Bộ chỉ số nhân sự kèm cách tính",
+    "Bảng điều khiển điều hành",
+    "Rà soát thuật ngữ tiếng Anh",
+    "Bổ sung báo cáo tháng, năm và sắp xếp menu"
+   ]
+  },
+  {
+   "v": "04.14",
+   "title": "Bảng công và Timesheet",
+   "date": "2026-10-24",
+   "last": "2026-10-24",
+   "status": "",
+   "lead": "Nâng cấp chấm công, timesheet và tăng ca",
+   "points": [
+    "Bảng công mỗi người một dòng theo tháng",
+    "Màn Timesheet và Tăng ca",
+    "Đưa việc đã làm vào gợi ý đánh giá"
+   ]
+  },
+  {
+   "v": "04.13",
+   "title": "Đánh giá nhân sự",
+   "date": "2026-10-21",
+   "last": "2026-10-21",
+   "status": "",
+   "lead": "Quản lý các kỳ đánh giá nhân sự",
+   "points": [
+    "Báo cáo theo loại đánh giá",
+    "Phiếu đánh giá A4, xuất PDF / XLSX",
+    "Theo dõi thiếu phiếu",
+    "Lập phiếu tham khảo có gợi ý điểm và nhận xét"
+   ]
+  },
+  {
+   "v": "04.12",
+   "title": "Sơ đồ từ định biên",
+   "date": "2026-10-20",
+   "last": "2026-10-21",
+   "status": "",
+   "lead": "Cập nhật sơ đồ tổ chức từ phiếu định biên",
+   "points": [
+    "Tự thêm nhân sự mới, vị trí chờ tuyển",
+    "Giữ nguyên bố cục và đường nối",
+    "Liên kết sơ đồ con"
+   ]
+  },
+  {
+   "v": "04.11",
+   "title": "Xuất XLSX ngân sách",
+   "date": "2026-10-16",
+   "last": "2026-10-20",
+   "status": "",
+   "lead": "Xuất phiếu ngân sách và định biên theo mẫu chuẩn",
+   "points": [
+    "File nhiều sheet có công thức tự tính",
+    "Cột Ngày điều, Ngày nghỉ",
+    "Gộp biến số chính sách"
+   ]
+  },
+  {
+   "v": "04.10",
+   "title": "Phiếu chính sách",
+   "date": "2026-10-16",
+   "last": "2026-10-16",
+   "status": "",
+   "lead": "Quản lý phiếu chính sách công trình theo vùng",
+   "points": [
+    "Phụ cấp, đi lại, nghỉ phép, bảo hiểm, sinh hoạt",
+    "Liên kết hai chiều với phiếu ngân sách",
+    "Phân theo 3 cấp đối tượng"
+   ]
+  },
+  {
+   "v": "04.09",
+   "title": "Giao diện phiếu ngân sách",
+   "date": "2026-10-15",
+   "last": "2026-10-19",
+   "status": "",
+   "lead": "Hoàn thiện bố cục phiếu ngân sách",
+   "points": [
+    "9 thẻ số thống kê",
+    "Khối Biến số có khoá an toàn",
+    "Công tắc Dự phóng / Công thức, Tách / Gộp dòng",
+    "Bộ chọn Cột và menu chuột phải dùng chung"
+   ]
+  },
+  {
+   "v": "04.08",
+   "title": "Phân nhóm bộ phận",
+   "date": "2026-10-15",
+   "last": "2026-10-20",
+   "status": "",
+   "lead": "Nhóm bộ phận dưới phòng ban, dự án dùng chung nhiều màn",
+   "points": [
+    "Áp dụng cho Sơ đồ, Định biên, Ngân sách",
+    "Tự sắp xếp theo thứ tự",
+    "Không ảnh hưởng quỹ lương"
+   ]
+  },
+  {
+   "v": "04.07",
+   "title": "Phiếu ngân sách công thức",
+   "date": "2026-10-14",
+   "last": "2026-10-20",
+   "status": "",
+   "lead": "Lập dự trù và theo dõi chi phí lương dự án",
+   "points": [
+    "4 giao diện: Định biên, Ngày công, Tiền lương, Bảng tính",
+    "Hai cách dự trù: theo công thức hoặc dự phóng",
+    "Đồng bộ hai chiều với phiếu định biên",
+    "Xuất PDF / XLSX A3 ngang có khối ký"
+   ]
+  },
+  {
+   "v": "04.06",
+   "title": "Phiếu định biên",
+   "date": "2026-10-14",
+   "last": "2026-10-20",
+   "status": "",
+   "lead": "Lập phiếu định biên cho văn phòng và công trình",
+   "points": [
+    "Lương thực tế và thang lương vị trí chờ tuyển",
+    "Tự gán quản lý trực tiếp",
+    "Cảnh báo vượt định biên",
+    "Xuất PDF / XLSX"
+   ]
+  },
+  {
+   "v": "04.05",
+   "title": "Thang bảng lương",
+   "date": "2026-10-14",
+   "last": "2026-10-14",
+   "status": "",
+   "lead": "Thang lương hợp nhất cho 3 nhóm với 3 bậc",
+   "points": [
+    "Mức sàn và lũy tiến theo bậc",
+    "Quy tắc xét bậc theo tuổi, thâm niên",
+    "Xem Đầy đủ / Rút gọn, xuất PDF / XLSX",
+    "Phiên bản: cập nhật, lưu, duyệt"
+   ]
+  },
+  {
+   "v": "04.04",
+   "title": "Trình sửa sơ đồ",
+   "date": "2026-10-13",
+   "last": "2026-10-15",
+   "status": "",
+   "lead": "Nâng cấp công cụ chỉnh sơ đồ tổ chức",
+   "points": [
+    "Tự sắp xếp, chỉnh số cột cấp dưới",
+    "Cập nhật nhân sự mới, nghỉ việc, vị trí chờ tuyển",
+    "Chọn vùng, menu chuột phải",
+    "Xuất PDF A3 ngang"
+   ]
+  },
+  {
+   "v": "04.03",
+   "title": "Chức năng định biên",
+   "date": "2026-10-12",
+   "last": "2026-10-12",
+   "status": "",
+   "lead": "Báo cáo và lập phiếu định biên nhân sự",
+   "points": [
+    "Tính định biên theo ngày lịch",
+    "Gộp dòng thay thế, bổ nhiệm, công nhân",
+    "Phiên bản phiếu",
+    "Cảnh báo định biên tự động"
+   ]
+  },
+  {
+   "v": "04.02",
+   "title": "So sánh lương",
+   "date": "2026-10-09",
+   "last": "2026-10-09",
+   "status": "",
+   "lead": "Phiếu so sánh thu nhập giữa 2–3 nhân viên",
+   "points": [
+    "Bảng tham số thu nhập mới nhất",
+    "Lương 5 kỳ gần nhất và thưởng các kỳ",
+    "Tờ phiếu A4, xuất PDF / XLSX"
+   ]
+  },
+  {
+   "v": "04.01",
+   "title": "Sơ đồ tổ chức",
+   "date": "2026-09-30",
+   "last": "2026-10-02",
+   "status": "",
+   "lead": "Sơ đồ tổ chức theo phòng ban, theo người và theo bộ phận",
+   "points": [
+    "Tự đề xuất theo quản lý trực tiếp",
+    "Vẽ lại và lưu tuỳ biến",
+    "Xuất PDF, PNG, XLSX"
+   ]
+  },
+  {
+   "v": "03.09",
+   "title": "Đọc CV ứng viên tải về",
+   "date": "2026-11-06",
+   "last": "2026-11-06",
+   "status": "Kế hoạch",
+   "lead": "Đọc CV tải về và nạp vào hồ sơ ứng viên, nhân viên",
+   "points": [
+    "Đổi tên file theo mã hồ sơ",
+    "Chỉ điền ô còn trống",
+    "Tách file gộp giấy tờ tuỳ thân",
+    "Cắt ảnh thẻ từ CV"
+   ]
+  },
+  {
+   "v": "03.08",
+   "title": "Tối ưu cơ sở dữ liệu",
+   "date": "2026-11-05",
+   "last": "2026-11-05",
+   "status": "Chờ xem",
+   "lead": "Gộp bảng trùng và bỏ cột không dùng, số liệu giữ nguyên",
+   "points": [
+    "Giảm số bảng và số cột",
+    "Bản sao cũ chuyển sang kho lưu trữ",
+    "Tổng lương từng kỳ không đổi"
+   ]
+  },
+  {
+   "v": "03.07",
+   "title": "Hồ sơ quá trình, ngân hàng",
+   "date": "2026-10-01",
+   "last": "2026-10-23",
+   "status": "",
+   "lead": "Chỉnh hồ sơ nhân viên và bổ sung tài khoản ngân hàng",
+   "points": [
+    "Tab Quá trình: màu mốc theo loại",
+    "Mục Cơ bản chia 4 cột, nút sao chép số",
+    "Tài khoản ngân hàng và chi nhánh"
+   ]
+  },
+  {
+   "v": "03.06",
+   "title": "Mô tả công việc",
+   "date": "2026-10-01",
+   "last": "2026-10-25",
+   "status": "",
+   "lead": "Danh sách và chi tiết mô tả công việc theo chức vụ",
+   "points": [
+    "Đồng bộ mô tả công việc và tiêu chuẩn năng lực",
+    "Trang chi tiết theo mẫu biểu công ty",
+    "Khung thiết lập KPI cơ bản",
+    "Xuất PDF A4 dọc và XLSX"
+   ]
+  },
+  {
+   "v": "03.05",
+   "title": "CV, ứng viên, lương thưởng cũ",
+   "date": "2026-10-01",
+   "last": "2026-10-25",
+   "status": "",
+   "lead": "Bổ sung CV nhân viên, ứng viên và lịch sử lương thưởng",
+   "points": [
+    "Tab CV: kinh nghiệm ngoài công ty",
+    "Nạp hồ sơ ứng viên vào Tuyển dụng",
+    "Lịch sử lương và thưởng các năm trước",
+    "Bản ngân sách lương dự án mới nhất"
+   ]
+  },
+  {
+   "v": "03.04",
+   "title": "Bổ sung dữ liệu cũ",
+   "date": "2026-10-01",
+   "last": "2026-10-25",
+   "status": "",
+   "lead": "Bổ sung dữ liệu nhân sự cũ từ hồ sơ lưu trữ, chỉ lấy dữ liệu khớp cao",
+   "points": [
+    "Hồ sơ đã nghỉ chỉ có trong dữ liệu cũ",
+    "Định danh, mã số thuế, địa chỉ, số sổ bảo hiểm",
+    "Quản lý trực tiếp của người đã nghỉ",
+    "Lương cũ và quá trình 2022–2023"
+   ]
+  },
+  {
+   "v": "03.03",
+   "title": "Phép năm",
+   "date": "2026-10-09",
+   "last": "2026-10-10",
+   "status": "",
+   "lead": "Tính phép năm còn lại theo công thức chuẩn",
+   "points": [
+    "Hiển thị ở hồ sơ và màn Nghỉ phép",
+    "Ngoại lệ giữ phép tồn sau tháng 3",
+    "Đối chiếu khớp báo cáo phép hiện hành"
+   ]
+  },
+  {
+   "v": "03.02",
+   "title": "Dữ liệu cũ",
+   "date": "2026-10-08",
+   "last": "2026-10-10",
+   "status": "",
+   "lead": "Đối chiếu và làm sạch dữ liệu cũ so với dữ liệu hiện tại",
+   "points": [
+    "Tự điền ô trống theo thứ tự tin cậy",
+    "Bổ sung người thân, bằng cấp, hợp đồng cũ, điều chuyển",
+    "Chuẩn hoá đơn vị, chức danh, khoá học",
+    "Dựng quá trình chức vụ theo thời gian"
+   ]
+  },
+  {
+   "v": "03.01",
+   "title": "Đồng bộ dữ liệu nguồn",
+   "date": "2026-09-29",
+   "last": "2026-09-30",
+   "status": "",
+   "lead": "Đồng bộ dữ liệu nhân sự từ hệ thống nguồn qua file trung gian",
+   "points": [
+    "Một nút Cập nhật dữ liệu, chống chạy chồng",
+    "Nạp bảng gốc và các bảng nghiệp vụ",
+    "Phát hiện bất thường lương theo kỳ",
+    "Ảnh thẻ nhân viên và bảng điều khiển 6 tab"
+   ]
+  },
+  {
+   "v": "02.08",
+   "title": "Dọn thư mục dự án",
+   "date": "2026-11-06",
+   "last": "2026-11-06",
+   "status": "Chờ duyệt",
+   "lead": "Sắp xếp lại thư mục dự án gọn và dễ tìm",
+   "points": [
+    "Cây thư mục theo nơi lưu thống nhất",
+    "File không dùng chuyển vào khu chờ xoá",
+    "Đổi tên thư mục tiếng Anh rõ nghĩa"
+   ]
+  },
+  {
+   "v": "02.07",
+   "title": "Bản xem điện thoại",
+   "date": "2026-10-22",
+   "last": "2026-10-25",
+   "status": "",
+   "lead": "Bản xem trên điện thoại, chỉ đọc, bảo mật hai lớp",
+   "points": [
+    "40 màn hình: Tổng quan, Báo cáo, Nhân sự, Lương, Sơ đồ",
+    "Dữ liệu mã hoá",
+    "Xuất XLSX / PDF và chuyển Bảng / Thẻ"
+   ]
+  },
+  {
+   "v": "02.06",
+   "title": "Thanh tab và hệ thống",
+   "date": "2026-10-20",
+   "last": "2026-10-24",
+   "status": "",
+   "lead": "Mở nhiều màn hình song song bằng thanh tab",
+   "points": [
+    "Tối đa 8 tab, tích hợp thanh tiêu đề",
+    "Màn Phiên bản trong menu Hệ thống",
+    "Màn Cảnh báo và cửa sổ khắc phục",
+    "Chuông thông báo trên máy tính và điện thoại"
+   ]
+  },
+  {
+   "v": "02.05",
+   "title": "Khởi động và rà soát",
+   "date": "2026-09-30",
+   "last": "2026-10-22",
+   "status": "",
+   "lead": "Khởi động ổn định và rà soát toàn bộ màn hình",
+   "points": [
+    "Tự kiểm tra dịch vụ, chờ sẵn sàng rồi mở",
+    "Chống trắng trang khi lỗi",
+    "Sửa 39 lỗi giao diện và hiệu năng",
+    "Bổ sung bản dịch tiếng Anh"
+   ]
+  },
+  {
+   "v": "02.04",
+   "title": "Đóng gói ứng dụng",
+   "date": "2026-09-30",
+   "last": "2026-10-07",
+   "status": "",
+   "lead": "Đóng gói phần mềm chạy trên Windows và bản xem ngoại tuyến",
+   "points": [
+    "Ứng dụng Windows với biểu tượng khay hệ thống",
+    "Nâng cấp bằng một lệnh",
+    "Bản HTML ngoại tuyến có mã hoá"
+   ]
+  },
+  {
+   "v": "02.03",
+   "title": "Kiến trúc phiên bản 02",
+   "date": "2026-10-01",
+   "last": "2026-10-02",
+   "status": "",
+   "lead": "Tái cấu trúc dữ liệu và giao diện cho phiên bản 02",
+   "points": [
+    "Cơ sở dữ liệu chia nhóm rõ ràng",
+    "Đồng bộ dữ liệu nguồn hai lượt, không xoá nguồn",
+    "Trung tâm cảnh báo chất lượng dữ liệu",
+    "Dải thẻ chỉ số trên các trang bảng"
+   ]
+  },
+  {
+   "v": "02.02",
+   "title": "Bảng lương và bảo hiểm",
+   "date": "2026-09-29",
+   "last": "2026-10-14",
+   "status": "",
+   "lead": "Chuẩn hoá dữ liệu bảng lương và các khoản bảo hiểm",
+   "points": [
+    "Tách riêng đoàn phí, kinh phí công đoàn, bảo hiểm nhân viên và công ty",
+    "Bỏ trùng chi phí công đoàn",
+    "Ẩn dòng không có dữ liệu lương"
+   ]
+  },
+  {
+   "v": "02.01",
+   "title": "Sao lưu tự động",
+   "date": "2026-09-29",
+   "last": "2026-09-30",
+   "status": "",
+   "lead": "Sao lưu dữ liệu và mã nguồn hằng ngày lên đám mây",
+   "points": [
+    "Nén và mã hoá bản sao lưu",
+    "Giữ bản theo vòng quay",
+    "Đã khôi phục thử thành công"
+   ]
+  },
+  {
+   "v": "01.10",
+   "title": "Hồ sơ nhân sự",
+   "date": "2026-10-07",
+   "last": "2026-10-20",
+   "status": "",
+   "lead": "Hồ sơ nhân sự đầy đủ với 8 tab thông tin",
+   "points": [
+    "Cơ bản, Quá trình công tác, Hợp đồng, Lương",
+    "Phép và phiếu, Đánh giá, Đào tạo",
+    "Tuyển dụng và Sơ đồ",
+    "Xuất hồ sơ PDF"
+   ]
+  },
+  {
+   "v": "01.09",
+   "title": "Nhân viên và ứng viên",
+   "date": "2026-10-07",
+   "last": "2026-10-07",
+   "status": "",
+   "lead": "Nâng cấp ngăn kéo hồ sơ nhân viên và ứng viên",
+   "points": [
+    "Tab Hợp đồng và cơ cấu thu nhập",
+    "Cảnh báo bất thường lương theo kỳ",
+    "Quá trình công tác dạng dòng thời gian",
+    "Xuất hồ sơ PDF A4 dọc"
+   ]
+  },
+  {
+   "v": "01.08",
+   "title": "Hoàn thiện giao diện mới",
+   "date": "2026-10-06",
+   "last": "2026-10-07",
+   "status": "",
+   "lead": "Chuẩn hoá giao diện theo góp ý sau khi dùng thử",
+   "points": [
+    "Quy chuẩn cột bảng và thứ tự đơn vị",
+    "Menu chuột phải thay nhấp đúp",
+    "Giao diện tiếng Anh",
+    "Định biên 12 tháng, sơ đồ tổ chức, hồ sơ nhân viên"
+   ]
+  },
+  {
+   "v": "01.07",
+   "title": "Kế hoạch giao diện mới",
+   "date": "2026-10-04",
+   "last": "2026-10-06",
+   "status": "",
+   "lead": "Làm mới khung giao diện và trải nghiệm người dùng",
+   "points": [
+    "Thanh menu bên trái, hàng tab góc nhìn",
+    "Thanh thời gian lọc theo kỳ",
+    "Ngăn kéo xem nhanh hồ sơ, phiếu lương, ứng viên, dự án",
+    "Chuẩn biểu đồ và bảng điều khiển 6 tab"
+   ]
+  },
+  {
+   "v": "01.06",
+   "title": "Báo cáo tháng và năm",
+   "date": "2026-09-30",
+   "last": "2026-10-07",
+   "status": "",
+   "lead": "Báo cáo tháng, năm dùng chung khung với báo cáo tuần",
+   "points": [
+    "Thống kê tổng quan và ngân sách lương",
+    "Công và lương kèm nhận định chung",
+    "Biến động nhân sự, nhận xét và đề xuất",
+    "Ẩn / hiện dòng tự tính lại tổng"
+   ]
+  },
+  {
+   "v": "01.05",
+   "title": "Chuẩn hoá bảng dữ liệu",
+   "date": "2026-09-30",
+   "last": "2026-10-01",
+   "status": "",
+   "lead": "Chuẩn hoá hiển thị bảng và bổ sung các màn nghiệp vụ",
+   "points": [
+    "Độ rộng cột, số thứ tự, dòng tổng và tổng nhóm",
+    "Cơ cấu lương và điều chỉnh thu nhập",
+    "Màn Phiếu duyệt và Cập nhật ngân sách",
+    "Hồ sơ ứng viên và tab Tuyển dụng"
+   ]
+  },
+  {
+   "v": "01.04",
+   "title": "Báo cáo ngân sách lương",
+   "date": "2026-09-29",
+   "last": "2026-10-17",
+   "status": "",
+   "lead": "Theo dõi ngân sách lương theo dự án và phòng ban",
+   "points": [
+    "Thẻ số liệu, lịch sử cập nhật ngân sách",
+    "Chi tiết thực hiện theo kỳ, liên kết sang Bảng lương",
+    "Hợp nhất phiếu ngân sách Mẫu 1, Mẫu 2 và luồng duyệt"
+   ]
+  },
+  {
+   "v": "01.03",
+   "title": "Báo cáo tuần",
+   "date": "2026-09-28",
+   "last": "2026-10-19",
+   "status": "",
+   "lead": "Báo cáo tuần tự tổng hợp trên khổ A4 ngang, nhập nhận xét trực tiếp",
+   "points": [
+    "Thống kê tổng quan, thẻ chỉ số và biểu đồ",
+    "Ngân sách lương vận hành và dự án",
+    "Biến động nhân sự 14 ngày, ẩn / hiện dòng",
+    "Nhận xét, đề xuất và xuất PDF"
+   ]
+  },
+  {
+   "v": "01.02",
+   "title": "Xây dựng nền tảng",
+   "date": "2026-09-28",
+   "last": "2026-09-28",
+   "status": "",
+   "lead": "Hoàn thành nền tảng dữ liệu, máy chủ và giao diện qua 5 giai đoạn",
+   "points": [
+    "Nạp dữ liệu nhân sự, tiền lương, ngân sách, đánh giá, tuyển dụng",
+    "Đăng nhập và phân quyền truy cập",
+    "Bảng dữ liệu dùng chung, hồ sơ nhân viên, bảng điều khiển kéo thả",
+    "Báo cáo tuần, tháng, năm kèm xuất PDF / XLSX"
+   ]
+  },
+  {
+   "v": "01.01",
+   "title": "Kế hoạch tổng thể",
+   "date": "2026-09-28",
+   "last": "2026-09-28",
+   "status": "",
+   "lead": "Khảo sát dữ liệu nguồn và lập kiến trúc tổng thể cho phần mềm",
+   "points": [
+    "Kiến trúc dữ liệu, máy chủ và giao diện web",
+    "Thiết kế cơ sở dữ liệu và quy trình nạp dữ liệu",
+    "Chuẩn giao diện, bảng điều khiển và xuất PDF / XLSX",
+    "Lộ trình triển khai 5 giai đoạn"
+   ]
+  }
+ ]
+}
