@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-10T09:38:12.699Z",
- "current": "06.02",
+ "generatedAt": "2026-12-11T02:18:39.108Z",
+ "current": "06.03",
  "versions": [
   {
    "v": "05.34",
@@ -211,6 +211,15 @@
     "Bảng, lưu đồ, ma trận ưu tiên",
     "Chức năng, luồng dữ liệu, kiến trúc"
    ]
+  },
+  {
+   "v": "06.03",
+   "title": "Demo lương ảo và làm giàu dữ liệu",
+   "date": null,
+   "last": null,
+   "status": "",
+   "lead": "",
+   "points": []
   },
   {
    "v": "06.02",
