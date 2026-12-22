@@ -13,6 +13,6 @@ Dữ liệu trong bản demo là dữ liệu minh hoạ: tên người, số ti�
 1. `app/src-tauri`: vỏ ứng dụng desktop (Tauri, Rust).
 2. `web`: giao diện web đã build sẵn mà vỏ ứng dụng mở. Dữ liệu demo trong `web/data.js` đã mã hoá.
 
-Mã nguồn của phần mềm chính không nằm trong kho này.
+Bản thiếu này đơn giản hơn so với bản mình đang ứng dụng, không cần cài SQL, Python, NodeJS... với mục đích chia sẻ anh em dễ hình dung kết cấu phần mềm HRM trong ngành Xây dựng mà mình đang làm.
 
 © Phạm Thành Đạt. Bảo lưu mọi quyền.
